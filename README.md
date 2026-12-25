@@ -1,6 +1,6 @@
 # 💫 About Me
 A passionate **Android Developer** & **Backend enthusiast** who loves tackling real-world problems!<br><be>👨‍💻**Hooked on CS**
-- 👨‍💻 Currently working on: [YouRead](https://github.com/singhDevs/YouRead)
+- 👨‍💻 Currently working on: [DynaPaper](https://github.com/singhDevs/DynaPaper)
 - 📦 Checkout the YouRead CLI: [YouRead](https://github.com/singhDevs/YouRead)<be>
 - 🌱 I’m currently improving on: AI tools, Android Development & Backend Technologies<be>
 - 📫 How to reach me: **guransh.workspace@gmail.com**
